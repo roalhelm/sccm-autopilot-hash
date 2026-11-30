@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+*.log
+AutopilotImport_*.csv
+Fehler_*.txt
+/output/
+/BlobDownload/
+*.csv
+._*
